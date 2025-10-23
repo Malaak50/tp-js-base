@@ -1,0 +1,22 @@
+// --- Exercice 1 ---
+var x = 5;
+let y = 10;
+const z = 15;//constante
+console.log(x, y, z);
+
+// --- Exercice 2 ---
+function testScope() {
+  if (true) {
+    var a = "var visible partout";
+    let b = "let visible ici seulement";
+  }
+  console.log(a);
+ // console.log(b); //let b est accessible uniquement dans le bloc if 
+}
+testScope();
+// --- Exercice 3---
+function sayHello(name) { 
+return `Bonjour ${name}`; 
+} 
+const sayHelloArrow = (name) => `Bonjour ${name}`; 
+sayHello(MALAK)
